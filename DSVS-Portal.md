@@ -23,8 +23,13 @@ Welcome to the DSVS Portal documentation. This wiki provides comprehensive infor
 - Component-based architecture with clear separation of concerns
 
 ### System Architecture Diagram
-![Editor _ Mermaid Chart-2025-04-08-132137](https://github.com/user-attachments/assets/f3e6a10a-0e95-4d06-81e3-c23a3906ca11)
 <img src="https://github.com/user-attachments/assets/f3e6a10a-0e95-4d06-81e3-c23a3906ca11" width="400" />
+
+### Component Structure Diagram
+<img src="https://github.com/user-attachments/assets/8cfae9af-f367-435b-9f63-54f8dff14f0c" width="400" />
+
+### Authentication Flow Diagram
+<img src="https://github.com/user-attachments/assets/cf518fc4-d664-416e-9fb2-2e7e8dbd2394" width="600" />
 
 ## Core Features
 
