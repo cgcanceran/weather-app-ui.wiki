@@ -1,4 +1,21 @@
-# DSVS Portal Overview
+# DSVS Portal Documentation
+
+Welcome to the DSVS Portal documentation. This wiki provides comprehensive information about the application's architecture, features, and development guidelines.
+
+## Quick Links
+- [Getting Started](Getting-Started)
+- [Architecture Overview](Architecture-Overview)
+- [Features](Features)
+- [Development Guide](Development-Guide)
+- [Deployment](Deployment)
+- [Security](Security)
+
+### Key Highlights
+- 🔐 Secure authentication with Keycloak integration
+- 📊 Advanced reporting and analytics
+- 👥 User management and activity tracking
+- 🔄 Real-time data visualization
+- 🛠 Modern tech stack with TypeScript
 
 ## Technology Stack
 - **Frontend Framework**: Next.js 14 with React 18
