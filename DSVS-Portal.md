@@ -1,0 +1,66 @@
+DSVS Portal Overview
+
+## Technology Stack
+- **Frontend Framework**: Next.js 14 with React 18
+- **UI Framework**: Mantine UI (v5)
+- **State Management**: Refine framework
+- **Styling**: Tailwind CSS with SASS
+- **Authentication**: NextAuth.js with Keycloak integration
+- **TypeScript** for type safety
+
+## Application Architecture
+- Built using the Refine framework for admin panels and B2B applications
+- Follows modern Next.js app directory structure
+- Component-based architecture with clear separation of concerns
+
+## Key Features
+- Authentication and Authorization (using Keycloak)
+- Dashboard functionality
+- Reporting system with multiple modules:
+  - User reports
+  - Blockchain reports
+  - ESAP reports
+  - User activity tracking
+- Administrative features
+- Data visualization (using Chart.js and Recharts)
+
+## Project Structure
+
+src/
+├── app/ # Next.js app router pages and API routes
+├── components/ # Reusable UI components
+├── api/ # API integration layer
+├── hooks/ # Custom React hooks
+├── utils/ # Utility functions
+├── contexts/ # React context providers
+├── interfaces/ # TypeScript interfaces
+├── providers/ # Service providers
+├── styles/ # Global styles
+└── themes/ # Theme configuration
+
+## Development Setup
+- Uses Yarn as package manager
+- Development tools:
+  - ESLint for code linting
+  - Prettier for code formatting
+  - Husky for git hooks
+  - TypeScript for type checking
+- Docker support for containerization
+
+## Environment Configuration
+- Uses environment variables for configuration
+- Supports different environments (local, production)
+- Includes Docker configuration for containerized deployment
+
+## Security Features
+- Keycloak integration for authentication
+- Role-based access control
+- Secure API endpoints
+- Environment variable management
+
+## Development Workflow
+- Development server: `yarn dev`
+- Production build: `yarn build`
+- Production server: `yarn start`
+- Code quality tools: ESLint, Prettier, TypeScript
+- Git hooks for code quality checks
