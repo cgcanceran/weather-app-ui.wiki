@@ -13,8 +13,6 @@
 - Follows modern Next.js app directory structure
 - Component-based architecture with clear separation of concerns
 
-## Key Features
-
 ## Core Features
 
 ### 1. Authentication & Authorization
@@ -31,7 +29,6 @@
 ### 3. Administrative Features
 - User management
 - Role management
-- System configuration
 
 ### 4. Data Visualization
 - Interactive charts
