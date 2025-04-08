@@ -26,17 +26,7 @@ DSVS Portal Overview
 
 ## Project Structure
 
-src/
-├── app/ # Next.js app router pages and API routes
-├── components/ # Reusable UI components
-├── api/ # API integration layer
-├── hooks/ # Custom React hooks
-├── utils/ # Utility functions
-├── contexts/ # React context providers
-├── interfaces/ # TypeScript interfaces
-├── providers/ # Service providers
-├── styles/ # Global styles
-└── themes/ # Theme configuration
+<pre> ``` src/ ├── app/ # Next.js app router pages and API routes ├── components/ # Reusable UI components ├── api/ # API integration layer ├── hooks/ # Custom React hooks ├── utils/ # Utility functions ├── contexts/ # React context providers ├── interfaces/ # TypeScript interfaces ├── providers/ # Service providers ├── styles/ # Global styles └── themes/ # Theme configuration ``` </pre>
 
 ## Development Setup
 - Uses Yarn as package manager
