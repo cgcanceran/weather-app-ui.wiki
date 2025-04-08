@@ -22,41 +22,7 @@ Welcome to the DSVS Portal documentation. This wiki provides comprehensive infor
 - Follows modern Next.js app directory structure
 - Component-based architecture with clear separation of concerns
 
-<pre> ```mermaid 
-graph TB
-    subgraph Frontend
-        Next[Next.js App]
-        UI[Mantine UI]
-        Refine[Refine Framework]
-    end
-
-    subgraph Authentication
-        Keycloak[Keycloak]
-        NextAuth[NextAuth.js]
-    end
-
-    subgraph Backend
-        API[API Layer]
-        DataProvider[Data Provider]
-    end
-
-    subgraph Storage
-        DB[(Database)]
-    end
-
-    Next --> UI
-    Next --> Refine
-    Refine --> NextAuth
-    NextAuth --> Keycloak
-    Refine --> API
-    API --> DataProvider
-    DataProvider --> DB
-
-    style Frontend fill:#f9f,stroke:#333,stroke-width:2px
-    style Authentication fill:#bbf,stroke:#333,stroke-width:2px
-    style Backend fill:#bfb,stroke:#333,stroke-width:2px
-    style Storage fill:#fbb,stroke:#333,stroke-width:2px
-``` </pre>
+<pre> ```mermaid graph TB subgraph Frontend Next[Next.js App] UI[Mantine UI] Refine[Refine Framework] end subgraph Authentication Keycloak[Keycloak] NextAuth[NextAuth.js] end subgraph Backend API[API Layer] DataProvider[Data Provider] end subgraph Storage DB[(Database)] end Next --> UI Next --> Refine Refine --> NextAuth NextAuth --> Keycloak Refine --> API API --> DataProvider DataProvider --> DB style Frontend fill:#f9f,stroke:#333,stroke-width:2px style Authentication fill:#bbf,stroke:#333,stroke-width:2px style Backend fill:#bfb,stroke:#333,stroke-width:2px style Storage fill:#fbb,stroke:#333,stroke-width:2px ``` </pre>
 
 ## Core Features
 
