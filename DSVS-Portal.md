@@ -24,7 +24,7 @@ Welcome to the DSVS Portal documentation. This wiki provides comprehensive infor
 
 ### System Architecture Diagram
 ![Editor _ Mermaid Chart-2025-04-08-132137](https://github.com/user-attachments/assets/f3e6a10a-0e95-4d06-81e3-c23a3906ca11)
-
+<img src="https://github.com/user-attachments/assets/f3e6a10a-0e95-4d06-81e3-c23a3906ca11" width="400" />
 
 ## Core Features
 
