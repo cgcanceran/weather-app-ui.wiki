@@ -35,6 +35,23 @@
 - Real-time updates
 - Custom dashboards
 
+## Module Details
+
+### User Management
+- User creation and management
+- Role assignment
+- Permission control
+
+### Reporting
+- Custom report generation
+- Data export
+- Analytics dashboard
+
+### Activity Tracking
+- User activity logs
+- System audit trails
+- Performance metrics
+
 ## Project Structure
 
 <pre> ``` 
