@@ -14,15 +14,29 @@
 - Component-based architecture with clear separation of concerns
 
 ## Key Features
-- Authentication and Authorization (using Keycloak)
-- Dashboard functionality
-- Reporting system with multiple modules:
-  - User reports
-  - Blockchain reports
-  - ESAP reports
-  - User activity tracking
-- Administrative features
-- Data visualization (using Chart.js and Recharts)
+
+## Core Features
+
+### 1. Authentication & Authorization
+- Keycloak integration
+- Role-based access control
+- Secure session management
+
+### 2. Reporting System
+- User reports
+- Blockchain reports
+- ESAP reports
+- User activity tracking
+
+### 3. Administrative Features
+- User management
+- Role management
+- System configuration
+
+### 4. Data Visualization
+- Interactive charts
+- Real-time updates
+- Custom dashboards
 
 ## Project Structure
 
