@@ -26,7 +26,8 @@ DSVS Portal Overview
 
 ## Project Structure
 
-`src/
+<pre> ``` 
+src/
 ├── app/ # Next.js app router pages and API routes
 ├── components/ # Reusable UI components
 ├── api/ # API integration layer
@@ -36,7 +37,8 @@ DSVS Portal Overview
 ├── interfaces/ # TypeScript interfaces
 ├── providers/ # Service providers
 ├── styles/ # Global styles
-└── themes/ # Theme configuration`
+└── themes/ # Theme configuration
+ ``` </pre>
 
 ## Development Setup
 - Uses Yarn as package manager
